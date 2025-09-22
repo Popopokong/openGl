@@ -1,0 +1,4 @@
+/Users/kong/OpenGLStarter/build/CMakeFiles/OpenGLStarter.dir
+/Users/kong/OpenGLStarter/build/CMakeFiles/copy_shaders.dir
+/Users/kong/OpenGLStarter/build/CMakeFiles/edit_cache.dir
+/Users/kong/OpenGLStarter/build/CMakeFiles/rebuild_cache.dir
